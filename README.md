@@ -13,8 +13,11 @@
 
 <br>
 - :school: I am a `Front End Developer`.
+<br>
 - :technologist: I love using Software as a solution for every `Problem`.
+<br>
 - :student: I’m currently learning `React Native` and `Vue`.
+<br>
 - :thinking: I’m currently open for a new `job opportunity`, this is my contact:(http://lnkiy.in/Ahmed_Hossam_Resume](https://www.linkedin.com/in/lautaro-cantero/).
 <br>
 
