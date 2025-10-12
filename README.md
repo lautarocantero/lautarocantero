@@ -1,6 +1,6 @@
-<h1 align="center">Hi , I'm Lautaro Cantero <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1> 
+<h1 align="center">Hola , soy Lautaro Cantero <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1> 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?colour=%23C8BE25&size=25¢er=true&vCenter=true&width=600&height=100&lines=Front+End+Developer;Programming+Enthusiast;Problem+Solver" />
+  <img src="https://readme-typing-svg.herokuapp.com?colour=%23C8BE25&size=25¢er=true&vCenter=true&width=600&height=100&lines=Front+End+Developer;Resuelvo+problemas" />
 </p>
 <br>
 
@@ -9,12 +9,9 @@
 <br>
 - 💻 Soy un `Desarrollador Front End`.
 <br>
-- :technologist: Me encanta usar el software como solución para cada `problema`.
-<br>
-- :student: Actualmente estoy aprendiendo `React Native` y `Vue`.
-<br>
-- :thinking: Estoy abierto a nuevas `oportunidades laborales`, este es mi contacto: [LinkedIn](https://www.linkedin.com/in/lautaro-cantero/).
-<br>
+- 💻 Me encanta usar el software como solución para cada **problema**.
+- 🎓 Actualmente estoy aprendiendo **React Native** y **Vue**.
+- 🤔 Estoy abierto a nuevas **oportunidades laborales**, este es mi contacto: [LinkedIn](https://www.linkedin.com/in/lautaro-cantero/).
 
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Connect-with-me.gif?raw=true" width="100px"></picture> Conectemos
 <p align="center">
