@@ -9,9 +9,10 @@
 <br>
 - 💻 Soy un `Desarrollador Front End`.
 <br>
-- 💻 Me encanta usar el software como solución para cada **problema**.
-- 🎓 Actualmente estoy aprendiendo **React Native** y **Vue**.
-- 🤔 Estoy abierto a nuevas **oportunidades laborales**, este es mi contacto: [LinkedIn](https://www.linkedin.com/in/lautaro-cantero/).
+<br> - :technologist: Me encanta usar el software como solución para cada problema.
+<br> - :student: Actualmente estoy aprendiendo React Native y Vue.
+<br> - :thinking: Estoy abierto a nuevas oportunidades laborales, este es mi contacto: [LinkedIn](https://www.linkedin.com/in/lautaro-cantero/).
+<br>
 
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Connect-with-me.gif?raw=true" width="100px"></picture> Conectemos
 <p align="center">
