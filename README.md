@@ -119,4 +119,5 @@
   <a href="https://cloudinary.com/" target="_blank">
     <img alt="Cloudinary" src="https://img.shields.io/badge/Cloudinary-%232A73CC.svg?style=plastic&logo=cloudin
 
-<br> --- ## 🐍 El Juego de la Serpiente comiendo mis Contribuciones <p align="center"> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt="Snake Game"/> </p>
+<br> --- ## 🐍 El Juego de la Serpiente comiendo mis Contribuciones 
+<p align="center"> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt="Snake Game"/> </p>
